@@ -6,4 +6,6 @@
 
 Finalizar con `comando sudo apt`
 
+[Agradecimientos](Agradecimientos)
+
 [Volver al inicio](Home)
