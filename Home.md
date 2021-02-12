@@ -7,3 +7,5 @@
 
 
 [Pasos para la instalación](Instalación)
+
+[Agradecimientos](Agradecimientos)
